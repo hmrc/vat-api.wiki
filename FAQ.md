@@ -10,7 +10,7 @@ A. As long as the period `From` or period `To` date falls within selection range
 
 ## Submit VAT Return ##
 
-#### Q. On a successful VAT submission we would like to share a confirmation reference to our users which they can persist for any future communication with HMRC if needed. Which field would be  will be ideal for us to share with our users ? ####
+#### Q. On a successful VAT submission we would like to share a confirmation reference to our users which they can persist for any future communication with HMRC if needed. Which field would be ideal for us to share with our users ? ####
 A. `formBundleNumber`
 
 #### Q. Should we surface the Period Key? #### 
