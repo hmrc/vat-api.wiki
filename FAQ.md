@@ -1,5 +1,19 @@
 # VAT-API FAQ #
 
+## Testing in Sandbox ##
+
+#### Q. How can I test different scenarios in Sandbox for an endpoint that returns canned data? ####
+A. If the endpoint is stateless, multiple Gov-Test-Scenarios will be provided. These scenarios can be found at the bottom of each endpoints specific documentation. 
+
+#### Q. Can I have a test user in Production? ####
+A. It is not possible to have any test users in production. 
+
+#### Q. Can I create a test user in Production? ####
+A. It is not possible to have any test users in production. 
+
+#### Q. I feel a key testing scenario has been missed, can I request that one is added to Sandbox? ####
+A. Yes! Raise an issue with the team, detailing the scenario / expected outcome and the team will look into it.
+
 ## VAT Obligations ##
 
 #### Q. Are the to and from dates inclusive or exclusive when matching an obligation period? ####
