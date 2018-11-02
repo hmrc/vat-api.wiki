@@ -19,7 +19,7 @@ A. Yes! Raise an issue with the team, detailing the scenario / expected outcome 
 #### Q. Are the to and from dates inclusive or exclusive when matching an obligation period? ####
 A. The `To` and `From` dates are Inclusive
 
-### Q. Will partially matched periods be returned? ###
+#### Q. Will partially matched periods be returned? ####
 A. As long as the period `From` or period `To` date falls within selection range, then it would get returned.
 
 ## Submit VAT Return ##
