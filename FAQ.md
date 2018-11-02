@@ -3,7 +3,7 @@
 ## Testing in Sandbox ##
 
 #### Q. How can I test different scenarios in Sandbox for an endpoint that returns canned data? ####
-A. If the endpoint is stateless, multiple Gov-Test-Scenarios will be provided. These scenarios can be found at the bottom of each endpoints specific documentation. 
+A. If the endpoint is stateless, multiple Gov-Test-Scenarios will be provided. These testing scenarios section can be found at the bottom of the endpoints specific documentation. 
 
 #### Q. Can I have a test user in Production? ####
 A. It is not possible to have any test users in production. 
