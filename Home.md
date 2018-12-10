@@ -1,1 +1,3 @@
-Welcome to the vat-api wiki!
+# Vat-Api Wiki
+
+## [Frequently Asked Questions](https://github.com/hmrc/vat-api/wiki/FAQ)
