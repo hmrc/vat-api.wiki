@@ -35,7 +35,7 @@ A. `formBundleNumber`
 
 ## Production Timings ##
 
-#### Q. After Submitting a VAT Return, how long is the delay before you can retrieve what was submitted via View Vat Return?? ####
+#### Q. After Submitting a VAT Return, how long is the delay before you can retrieve what was submitted via View Vat Return? ####
 A. `This information should be available almost immediately, please allow a couple of seconds`
 
 #### Q. After submitting a VAT Return, how long before View Obligations will show that PeriodKey as being fulfilled? ####
