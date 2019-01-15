@@ -39,4 +39,4 @@ A. `formBundleNumber`
 A. `This information should be available almost immediately, please allow a couple of seconds`
 
 #### Q. After submitting a VAT Return, how long before View Obligations will show that PeriodKey as being fulfilled? ####
-A. `following a VAT submission, it can take a few seconds (around 5) for the obligation to be marked as fulfilled in backend systems.`
+A. 
