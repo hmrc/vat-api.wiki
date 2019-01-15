@@ -40,6 +40,3 @@ A. `This information should be available almost immediately, please allow a coup
 
 #### Q. After submitting a VAT Return, how long before View Obligations will show that PeriodKey as being fulfilled? ####
 A. `following a VAT submission, it can take a few seconds (around 5) for the obligation to be marked as fulfilled in backend systems.`
-
-#### Q. As a Hybrid Customer - After submitting a VAT return how long before View Obligations will show that PeriodKey as being Fulfilled? ####
-A. `If a submission is made Monday to Thursday during normal working hours, the obligation will be updated by the following morning, this will be earlier in some cases. If the return is received after 6pm on a Friday, then it is possible that their obligation will not be marked as fulfilled until the following Tuesday (or maybe Wednesday if there is a bank holiday). The obligation will be marked as met on the date it is received from the software, so a customer will not receive a penalty if the return was provided within the required time.`
