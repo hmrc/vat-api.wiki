@@ -14,5 +14,4 @@
 **Note A:** You are now able to retrieve open obligations without supplying a `from` and `to` date range. You can simply supply `status=O` and you will receive all open obligations.  
 
 ## Earlier Changes
-They can be found here:
-* [Changelog](https://github.com/hmrc/vat-api/blob/master/CHANGELOG.md)
+They can be found [here](https://github.com/hmrc/vat-api/blob/master/CHANGELOG.md)
