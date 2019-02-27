@@ -1,3 +1,6 @@
+## 27-Feb-2019
+Note to vendors: The [Create Test User API](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/api-platform-test-user/1.0) and [Create Test User Frontend](https://developer.service.hmrc.gov.uk/api-test-user) have been updated to work with the MTD VAT-API, for both **Individuals** and **Organisations** in the Sandbox
+
 ## 25-Feb-2019
 | Change       | Version  | Status                               | Endpoint                 | Details         
 | :----------- | :------: | :----------------------------------- | :----------------------- | :-------------- 
