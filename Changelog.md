@@ -1,3 +1,9 @@
+## 1st March 2019
+**🔧 Retrieve VAT obligations** `v1.0` `Released into Production`
+* You are now able to retrieve open obligations without supplying a `from` and `to` date range. You can simply supply `status=O` and you will receive all open obligations.
+
+***
+
 ## 27th February 2019
 **ℹ️ Information only** `Testable in Sandbox`
 * The [Create Test User API](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/api-platform-test-user/1.0) and [Create Test User Frontend](https://developer.service.hmrc.gov.uk/api-test-user) have been updated to work with the MTD VAT-API, for both **Individuals** and **Organisations** in the Sandbox
