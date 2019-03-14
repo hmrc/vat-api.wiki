@@ -1,20 +1,36 @@
-## 27-Feb-2019
-Note to vendors: The [Create Test User API](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/api-platform-test-user/1.0) and [Create Test User Frontend](https://developer.service.hmrc.gov.uk/api-test-user) have been updated to work with the MTD VAT-API, for both **Individuals** and **Organisations** in the Sandbox
+## 27th February 2019
+**ℹ️ Information only** `Testable in Sandbox`
+* The [Create Test User API](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/api-platform-test-user/1.0) and [Create Test User Frontend](https://developer.service.hmrc.gov.uk/api-test-user) have been updated to work with the MTD VAT-API, for both **Individuals** and **Organisations** in the Sandbox
 
-## 25-Feb-2019
-| Change       | Version  | Status                               | Endpoint                 | Details         
-| :----------- | :------: | :----------------------------------- | :----------------------- | :-------------- 
-| Addition     | v1.0     | Documentation only                   | Retrieve liabilities     | Clarified 'to' and 'from' date         
-| Addition     | v1.0     | Documentation only                   | Retrieve payments        | Clarified 'to' and 'from' date                
-| Addition     | v1.0     | Documentation only                   | Submit VAT return        | Clarified box 6-9 only accepting whole pounds              
-| Addition     | v1.0     | Documentation only                   | View VAT return          | Added NOT_FOUND error 
+***
 
-## 12-Feb-2019
-| Change    | Version  | Status                               | Endpoint                            | Details                               
-| :------:  | :------: | :-----------------------------------:| :---------------------------------: | :-----:
-| Improvement  | v1.0     | Testable in Sandbox               | Retrieve obligations                | See note A
+## 25th February 2019
+**🔧 Retrieve VAT liabilities** `v1.0` `Documentation`
+* Clarified 'to' and 'from' date
 
-**Note A:** You are now able to retrieve open obligations without supplying a `from` and `to` date range. You can simply supply `status=O` and you will receive all open obligations.  
+**🔧 Retrieve VAT payments** `v1.0` `Documentation`
+* Clarified 'to' and 'from' date
+
+**🔧 Submit VAT return for period** `v1.0` `Documentation`
+* Clarified box 6-9 only accept whole pounds with or without decimals
+
+**🔧 View VAT return** `v1.0` `Documentation`
+* Added error NOT_FOUND, previously missing from documentation
+
+***
+
+## 12th February 2019
+**🔧 Retrieve VAT obligations** `v1.0` `Testable in Sandbox`
+* You are now able to retrieve open obligations without supplying a `from` and `to` date range. You can simply supply `status=O` and you will receive all open obligations.
+
+***
+
+## 24th January 2019
+**🔧 Submit VAT return for period** `v1.0` `Released to Production`
+* Added additional error for Submit VAT Return when made too early: TAX_PERIOD_NOT_ENDED
+* Added Gov-Test-Scenario for additional error
+
+***
 
 ## Earlier Changes
 They can be found [here](https://github.com/hmrc/vat-api/blob/master/CHANGELOG.md)
