@@ -1,3 +1,7 @@
+## 14th March 2019
+**📖 Retrieve VAT obligations** `v1.0` `Documentation change`
+* Clarification in the Documentation that you can omit the `status` parameter to retrieve all obligations.
+
 ## 1st March 2019
 **🔧 Retrieve VAT obligations** `v1.0` `Released into Production`
 * You are now able to retrieve open obligations without supplying a `from` and `to` date range. You can simply supply `status=O` and you will receive all open obligations.
