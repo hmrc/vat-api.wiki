@@ -44,3 +44,6 @@ A. This information should be available almost immediately, please allow a coupl
 A. The vast majority of transactions will be completed within 5 seconds however in some cases the delay may be a lot longer.
 In the event that this happens the process is as follows: If a submission is made Monday to Thursday during normal working hours, the obligation will be updated by the following morning, this may be earlier in some cases. If the return is received after 6pm on a Friday, then it is possible that their obligation will not be marked as fulfilled until the following Tuesday (or maybe Wednesday if there is a bank holiday). The obligation will be marked as met on the date it is received from the software, so a customer will not receive a penalty if the return was provided within the required time.
 
+## Fraud Prevention Headers ##
+
+#### Any questions around fraud prevention headers should be directed to SDSTeam@hmrc.gov.uk as the VAT API team does not manage the fraud prevention headers. For a list of all the questions that have been asked before please see: [here](https://github.com/hmrc/vat-api/issues?utf8=%E2%9C%93&q=is%3Aissue+label%3Afraud-prevention-headers+)
