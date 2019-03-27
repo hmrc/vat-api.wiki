@@ -1,3 +1,10 @@
+## 27th March 2019
+**📖 All GET endpoints** `v1.0` `Documentation change`
+* Clarification in the documentation that 'Content-Type' is not required for GET requests.
+
+**🔧 Updated internal library dependencies** `v1.0` `Released into Production`
+
+
 ## 14th March 2019
 **📖 Retrieve VAT obligations** `v1.0` `Documentation change`
 * Clarification in the Documentation that you can omit the `status` parameter to retrieve all obligations.
