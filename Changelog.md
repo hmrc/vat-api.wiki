@@ -1,6 +1,8 @@
 ## 4th April 2019
-**🔧 Retrieve VAT obligations** `v1.0` `Released into Production`
-* Allows date range between 1 and 366 days if the queried year is a leap year.
+**🔧 Retrieve VAT obligations** `v1.0` `Released into Production`<br>
+**🔧 Retrieve VAT liabilities** `v1.0` `Released into Production`<br>
+**🔧 Retrieve VAT payments** `v1.0` `Released into Production`
+* Date range amended to allow between 1 and 366 days if the queried year is a leap year.
 
 
 ## 27th March 2019
