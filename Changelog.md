@@ -1,3 +1,8 @@
+## 4th April 2019
+**🔧 Retrieve VAT obligations** `v1.0` `Released into Production`
+* Allows date range between 1 and 366 days if the queried year is a leap year.
+
+
 ## 27th March 2019
 **📖 All GET endpoints** `v1.0` `Documentation change`
 * Clarification in the documentation that 'Content-Type' is not required for GET requests.
@@ -22,16 +27,16 @@
 ***
 
 ## 25th February 2019
-**🔧 Retrieve VAT liabilities** `v1.0` `Documentation`
+**📖 Retrieve VAT liabilities** `v1.0` `Documentation`
 * Clarified 'to' and 'from' date
 
-**🔧 Retrieve VAT payments** `v1.0` `Documentation`
+**📖 Retrieve VAT payments** `v1.0` `Documentation`
 * Clarified 'to' and 'from' date
 
-**🔧 Submit VAT return for period** `v1.0` `Documentation`
+**📖 Submit VAT return for period** `v1.0` `Documentation`
 * Clarified box 6-9 only accept whole pounds with or without decimals
 
-**🔧 View VAT return** `v1.0` `Documentation`
+**📖 View VAT return** `v1.0` `Documentation`
 * Added error NOT_FOUND, previously missing from documentation
 
 ***
