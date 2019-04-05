@@ -24,6 +24,9 @@ A. The period key is an identifier for the obligation, and the obligation data (
 
 The advice from HMRC - the period key shouldn't be surfaced to customers as the software should manage it, but as always it's not our place as an API delivery team to influence vendor software.
 
+#### Q. What happens when a user ceases to trade mid period? #### 
+A. As part of VAT De-registration, the user's current obligation would have the periodTo date automatically adjusted.
+
 ## Submit VAT Return ##
 
 #### Q. On a successful VAT submission we would like to share a confirmation reference to our users which they can persist for any future communication with HMRC if needed. Which field would be ideal for us to share with our users ? ####
