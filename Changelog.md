@@ -1,14 +1,3 @@
-## 4th April 2019
-**🔧 Retrieve VAT obligations** `v1.0` `Released into Production`<br>
-* Date range amended to allow between 1 and 366 days if the queried year is a leap year.
-<br>_Previous acceptable date range was 2-366 days, regardless of which year is queried._
-
-**🔧 Retrieve VAT liabilities** `v1.0` `Released into Production`<br>
-**🔧 Retrieve VAT payments** `v1.0` `Released into Production`
-* Date range amended to allow between 1 and 366 days if the queried year is a leap year.
-<br>_Previous acceptable date range was 2-365 days, regardless of which year is queried._
-
-
 ## 27th March 2019
 **📖 All GET endpoints** `v1.0` `Documentation change`
 * Clarification in the documentation that 'Content-Type' is not required for GET requests.
