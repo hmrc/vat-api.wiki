@@ -1,3 +1,10 @@
+## 24th April 2019
+**:wrench: Retrieve VAT Obligations, Retrieve VAT Payments, Retrieve VAT Liabilities** `v1.0` `Testable in Sandbox`<br>
+* Added Gov-Test Scenarios for 2018, new scenarios added to Documentation.
+
+**:wrench: Submit VAT Return** `v1.0` `Released into Production`<br>
+* Removed the redundant information from the error message returned when submitting an invalid json.
+
 ## 27th March 2019
 **📖 All GET endpoints** `v1.0` `Documentation change`
 * Clarification in the documentation that 'Content-Type' is not required for GET requests.
