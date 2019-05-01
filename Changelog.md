@@ -1,3 +1,8 @@
+## 1st May 2019
+
+**📦 Internal updates to:**
+* All endpoints - Dependency updates
+
 ## 24th April 2019
 **:wrench: Retrieve VAT Obligations, Retrieve VAT Payments, Retrieve VAT Liabilities** `v1.0` `Testable in Sandbox`<br>
 * Added Gov-Test Scenarios for 2018, new scenarios added to Documentation.
