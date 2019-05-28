@@ -1,3 +1,7 @@
+## 28th May 2019
+**🔧 Retrieve VAT obligations**  `v1.0`
+* Fix edge case where 404 response is returned with an empty body
+
 ## 1st May 2019
 
 **📦 Internal updates to:**
