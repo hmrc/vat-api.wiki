@@ -1,11 +1,22 @@
+## 30th May 2019
+**📖 VAT Endpoints** `v1.0` `Documentation change`
+* Improved wording of 'DATE_RANGE_INVALID' errors.
+* Amended 'INVALID_MONETARY_AMOUNT' error.
+
+***
+
 ## 28th May 2019
 **🔧 Retrieve VAT obligations**  `v1.0`
 * Fix edge case where 404 response is returned with an empty body
+
+***
 
 ## 1st May 2019
 
 **📦 Internal updates to:**
 * All endpoints - Dependency updates
+
+***
 
 ## 24th April 2019
 **:wrench: Retrieve VAT Obligations, Retrieve VAT Payments, Retrieve VAT Liabilities** `v1.0` `Testable in Sandbox`<br>
@@ -14,16 +25,22 @@
 **:wrench: Submit VAT Return** `v1.0` `Released into Production`<br>
 * Removed the redundant information from the error message returned when submitting an invalid json.
 
+***
+
 ## 27th March 2019
 **📖 All GET endpoints** `v1.0` `Documentation change`
 * Clarification in the documentation that 'Content-Type' is not required for GET requests.
 
 **🔧 Updated internal library dependencies** `v1.0` `Released into Production`
 
+***
+
 
 ## 14th March 2019
 **📖 Retrieve VAT obligations** `v1.0` `Documentation change`
 * Clarification in the Documentation that you can omit the `status` parameter to retrieve all obligations.
+
+***
 
 ## 1st March 2019
 **🔧 Retrieve VAT obligations** `v1.0` `Released into Production`
