@@ -1,3 +1,13 @@
+## 31st May 2019
+**:book: VAT Endpoints** `v1.0` `Documentation change`
+* Improved wording of 'DATE_RANGE_INVALID' errors.
+* Amended 'INVALID_MONETARY_AMOUNT' error.
+
+**📦 Internal updates to:**
+* Submit VAT Return endpoint.
+
+***
+
 ## 28th May 2019
 **🔧 Retrieve VAT obligations**  `v1.0`
 * Fix edge case where 404 response is returned with an empty body
