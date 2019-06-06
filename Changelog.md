@@ -1,7 +1,13 @@
+## 6th June 2019
+**:book: VAT Endpoints** `v1.0` `Documentation change`
+* Improved description of 'CLIENT_OR_AGENT_NOT_AUTHORISED' errors.
+
+***
+
 ## 31st May 2019
 **:book: VAT Endpoints** `v1.0` `Documentation change`
-* Improved wording of 'DATE_RANGE_INVALID' errors.
-* Amended 'INVALID_MONETARY_AMOUNT' error.
+* Improved description of 'DATE_RANGE_INVALID' errors.
+* Amended description of 'INVALID_MONETARY_AMOUNT' errors.
 
 **📦 Internal updates to:**
 * Submit VAT Return endpoint.
