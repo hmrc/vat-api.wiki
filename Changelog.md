@@ -1,3 +1,11 @@
+## 29th October 2019
+**📦 Internal library updates to vat-api** `v1.0` `Released to Production`
+
+## 25th October 2019
+**📦 Internal library updates to vat-api** `v1.0` `Testable in Sandbox`
+
+***
+
 ## 6th June 2019
 **:book: VAT Endpoints** `v1.0` `Documentation change`
 * Improved description of 'CLIENT_OR_AGENT_NOT_AUTHORISED' errors.
