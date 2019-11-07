@@ -1,5 +1,7 @@
 ## 7th November 2019
-**📦 Updated Obligation to align with adjusted backend specifications** `v1.0` `Released to Sandbox and Production`
+**📦 Updated View VAT Obligations to align with adjusted backend specifications** `v1.0` `Released to Sandbox and Production`
+
+***
 
 ## 29th October 2019
 **📦 Internal library updates to vat-api** `v1.0` `Released to Production`
