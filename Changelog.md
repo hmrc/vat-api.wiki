@@ -1,3 +1,8 @@
+## 9th January 2019
+**🔧 Internal library updates to vat-api** `v1.0` `Released to Production`
+- Internal library updates
+- Auditing of client IDs 
+
 ## 7th November 2019
 **📦 Updated View VAT Obligations to align with adjusted backend specifications** `v1.0` `Released to Sandbox and Production`
 
