@@ -1,7 +1,12 @@
 ## Prerequisites:
 1. Setup vendor application on the [Developer Hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api) for the Sandbox environment
 
-2. Subscribe the application to [VAT (MTD)](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/vat-api/1.0), [Create Test User](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/api-platform-test-user/1.0), [Agent Authorisation](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/agent-authorisation-api/1.0), [Agent Authorisation Test Support](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/agent-authorisation-test-support-api/1.0)
+2. Subscribe your vendor application to the VAT APIs you are trying to test:<br>
+• [VAT (MTD) API](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/vat-api/1.0)<br>
+    and the following:<br>
+• [Create Test User API](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/api-platform-test-user/1.0)<br>
+• [Agent Authorisation API](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/agent-authorisation-api/1.0)<br>
+• [Agent Authorisation Test Support API](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/agent-authorisation-test-support-api/1.0) - requires whitelisting
 
 ## Steps:
 1. Create an agent using the `/agents` Create Test User endpoint ([Documentation](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/api-platform-test-user/1.0))
