@@ -6,7 +6,10 @@
     and the following:<br>
 • [Create Test User API](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/api-platform-test-user/1.0)<br>
 • [Agent Authorisation API](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/agent-authorisation-api/1.0)<br>
-• [Agent Authorisation Test Support API](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/agent-authorisation-test-support-api/1.0) - requires whitelisting
+• [Agent Authorisation Test Support API](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/agent-authorisation-test-support-api/1.0) - requires whitelisting (see next step)
+
+3. Request to be Whitelisted for the [Agent Authorisation Test Support API](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/agent-authorisation-test-support-api/1.0):<br>
+To do this contact the Software Developers Support Team (SDST) at SDSTeam@hmrc.gov.uk and provide them with your _Application ID_ found on the Developer Hub.
 
 ## Steps:
 1. Create an agent using the `/agents` Create Test User endpoint ([Documentation](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/api-platform-test-user/1.0))
