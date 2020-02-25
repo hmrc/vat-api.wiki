@@ -35,7 +35,6 @@
 
    Navigate to the grant authority URL
 
-   * The scope `write:sent-invitations` is necessary to setup agent client relationships
    * Use your application `client_id`
    * Use your application `redirect_uri` <br><br>
 
@@ -43,7 +42,7 @@
    https://test-api.service.hmrc.gov.uk/
      oauth/authorize?response_type=code
        &client_id=
-         &scope=read:vat+write:vat+write:sent-invitations
+         &scope=read:vat+write:vat
            &redirect_uri=
    ```
 
@@ -65,7 +64,7 @@
    ```
 ***
 
-4. Using the vat-api with a VAT user ([Documentation](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/vat-api/1.0))
+4. Using the vat-api ([Documentation](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/vat-api/1.0))
 
    * Use user's Authorization `access_token` returned in step 3
    * Use user's `vrn` from step 1
