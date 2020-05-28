@@ -1,5 +1,5 @@
 ## 28th May 2020
-**🔧 Internal improvements to vat-api** `v1.0` `Testable in Sandbox`
+**🔧 Internal improvements to vat-api** `v1.0` `Released to Sandbox and Production`
 
 ## 9th January 2019
 **🔧 Internal library updates to vat-api** `v1.0` `Released to Production`
