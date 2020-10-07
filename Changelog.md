@@ -1,7 +1,7 @@
 ## 28th May 2020
 **🔧 Internal improvements to vat-api** `v1.0` `Released to Sandbox and Production`
 
-## 9th January 2019
+## 9th January 2020
 **🔧 Internal library updates to vat-api** `v1.0` `Released to Production`
 - Internal library updates
 - Auditing of client IDs 
