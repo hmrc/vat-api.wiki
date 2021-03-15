@@ -1,3 +1,11 @@
+## 15th March 2021
+**🔧 New error 'RULE_INSOLVENT_TRADER' for insolvent traders for all endpoints** `v1.0` `Released to Sandbox and Production` [Documentation](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/vat-api/1.0)
+* Retrieve VAT obligations
+* Submit VAT return for period
+* View VAT Return
+* Retrieve VAT liabilities
+* Retrieve VAT payments
+
 ## 28th May 2020
 **🔧 Internal improvements to vat-api** `v1.0` `Released to Sandbox and Production`
 
