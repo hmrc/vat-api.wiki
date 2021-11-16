@@ -1,3 +1,14 @@
+## 9th November 2021
+**🔧 Api updated to point to new stub**
+
+## 19th October 2021
+**📦 Internal updates to all endpoints:**
+* Logging levels updated to prevent over-logging
+
+## 16th August 2021
+**📦 Internal updates to all endpoints:**
+* BP_KEY logging tweaked to prevent over-logging
+
 ## 27th July 2021
 
 **📦 Internal updates to all endpoints:**
