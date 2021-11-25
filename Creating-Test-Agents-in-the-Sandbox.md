@@ -1,4 +1,4 @@
-# This is currently under review - please do not use #
+As of 25th Nov 2021, the below setup is working:
 
 ## Prerequisites:
 1. Setup vendor application on the [Developer Hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api) for the Sandbox environment
@@ -66,7 +66,8 @@
            &redirect_uri=
    ```
 
-   Login with the agent's `userId` and `password` to grant authority
+   Login with the agent's `userId` and `password` to grant authority.
+   If shown an identity verification page, enter any random NINO and select "success" to bypass.
 
 ***
 
