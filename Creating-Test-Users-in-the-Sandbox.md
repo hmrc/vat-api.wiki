@@ -9,7 +9,8 @@ As of 25th Nov 2021, the below setup is working:
 • [Create Test User API](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/api-platform-test-user/1.0)
 
 ## Steps:
-1. Create a user using the `/organisations` Create Test User endpoint ([Documentation](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/api-platform-test-user/1.0))
+1. Create a user using the `/organisations` Create Test User endpoint ([Documentation](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/api-platform-test-user/1.0))<br>
+Alternatively use the Create Test User [frontend](https://developer.service.hmrc.gov.uk/api-test-user)
 
    Example response
    ```
