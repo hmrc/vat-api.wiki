@@ -1,3 +1,5 @@
+As of 25th Nov 2021, the below setup is working:
+
 ## Prerequisites:
 1. Setup vendor application on the [Developer Hub](https://developer.service.hmrc.gov.uk/api-documentation/docs/api) for the Sandbox environment
 
@@ -7,7 +9,7 @@
 • [Create Test User API](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/api-platform-test-user/1.0)
 
 ## Steps:
-1. Create a user using either `/individuals` or `/organisations` Create Test User endpoints ([Documentation](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/api-platform-test-user/1.0))
+1. Create a user using the `/organisations` Create Test User endpoint ([Documentation](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/api-platform-test-user/1.0))
 
    Example response
    ```
