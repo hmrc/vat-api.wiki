@@ -16,11 +16,13 @@ As of 25th Nov 2021, the below setup is working:
    Example response:
    ```
    {
-    "userId": "502831550176",
-    "password": "Qje4Ty4c2cid",
-    "userFullName": "Dale Mansell",
-    "emailAddress": "dale.mansell@example.com",
-    "agentServicesAccountNumber": "ZARN0664264"
+    "userId": "067962312887",
+    "password": "fnjkvii3cQoa",
+    "userFullName": "Taylor Mansell",
+    "emailAddress": "taylor.mansell@example.com",
+    "agentServicesAccountNumber": "MARN0866834",
+    "agentCode": "290131684456",
+    "groupIdentifier": "9697543130"
    }
    ```
 
