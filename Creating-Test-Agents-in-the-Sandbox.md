@@ -67,7 +67,6 @@ As of 25th Nov 2021, the below setup is working:
    ```
 
    Login with the agent's `userId` and `password` to grant authority.
-   If shown an identity verification page, enter any random NINO and select "success" to bypass.
 
 ***
 
