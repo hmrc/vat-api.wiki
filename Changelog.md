@@ -1,3 +1,6 @@
+## 17th August 2022
+**🔧 Addressed HTML being passed from rare downstream errors**
+
 ## 9th November 2021
 **🔧 Api updated to point to new stub**
 
