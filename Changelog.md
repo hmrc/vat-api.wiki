@@ -1,7 +1,7 @@
 ## 10th October 2022
-**📖 Retrieve VAT Penalties** `v1.0` `Documentation` `Endpoint Released to Sandbox`
+**📖 Retrieve VAT Penalties** `v1.0` `Documentation Released to Sandbox` `Endpoint Released to Sandbox`
 
-**📖 Retrieve VAT Financial data** `v1.0` `Documentation` `Endpoint Released to Sandbox`
+**📖 Retrieve VAT Financial data** `v1.0` `Documentation Released to Sandbox` `Endpoint Released to Sandbox`
 
 ## 17th August 2022
 **🔧 Addressed HTML being passed from rare downstream errors**
