@@ -1,3 +1,10 @@
+## 20th February 2023
+**🔧 Retrieve VAT Penalties** `v1.0` `Released into Production`
+* You are now able to retrieve vat penalties
+
+**🔧 Retrieve VAT financial data** `v1.0` `Released into Production`
+* You are now able to retrieve vat financial data relating to penalties
+
 ## 10th October 2022
 **📖 Retrieve VAT Penalties** `v1.0` `Documentation Released to Sandbox` `Endpoint Released to Sandbox`
 
